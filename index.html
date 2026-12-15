@@ -28,9 +28,19 @@
   ul li{padding:8px 0 8px 30px;position:relative;color:var(--muted)}
   ul li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
   footer{margin-top:48px;color:#7d88b8;font-size:13px;text-align:center}
+  .sticky{position:sticky;top:0;z-index:10;background:rgba(11,21,48,.96);backdrop-filter:blur(8px);border-bottom:1px solid #26367a;padding:10px 20px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .sticky a{color:var(--ink);text-decoration:none;font-weight:700;border:1px solid var(--gold);border-radius:999px;padding:8px 14px}
+  .sticky a.primary{background:var(--gold);color:#1a1206}
+  .store{margin-top:18px;text-align:center}
+  .store a{color:var(--gold);font-weight:700}
 </style>
 </head>
 <body>
+<nav class="sticky" aria-label="Quick product links">
+  <a class="primary" href="https://jenikurniyanto.gumroad.com/l/vqrupkg">Free Checklist</a>
+  <a href="https://jenikurniyanto.gumroad.com/">All Gumroad Products</a>
+  <a href="https://lynk.id/jenikurniyanto29">Jenstore Lynk.id</a>
+</nav>
 <div class="wrap">
   <span class="badge">Phone-first · Faceless · Beginner friendly</span>
   <h1>Sell your first digital product <span class="g">from your phone</span></h1>
@@ -71,6 +81,7 @@
     </div>
   </div>
 
+  <p class="store">Want everything in one place? <a href="https://jenikurniyanto.gumroad.com/">Browse the full Gumroad store</a>.</p>
   <footer>Built phone-first by Pinggiran Digital · Honest products, no income promises — just a clear first step.</footer>
 </div>
 </body>
